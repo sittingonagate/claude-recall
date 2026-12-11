@@ -68,13 +68,13 @@ Two steps, both required.
 **1. Install the plugin.** At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install verbatim-recall --marketplace Aypex-agent/claude-recall
+/plugin install verbatim-recall --marketplace sittingonagate/claude-recall
 ```
 
 Answer `y` to add the marketplace, then pick a scope (user is first). From a shell:
 
 ```sh
-claude plugin install verbatim-recall --marketplace Aypex-agent/claude-recall
+claude plugin install verbatim-recall --marketplace sittingonagate/claude-recall
 ```
 
 That installs the `recall` MCP server, the memory hook and a SessionStart hook. Start a new
@@ -102,7 +102,7 @@ The index (`index.db`), the review counter (`state.json`) and the note's flag li
 ### By hand, without the plugin system
 
 ```sh
-git clone https://github.com/Aypex-agent/claude-recall ~/.claude/recall
+git clone https://github.com/sittingonagate/claude-recall ~/.claude/recall
 claude mcp add -s user recall -- uv run --quiet --script ~/.claude/recall/server.py
 ```
 
