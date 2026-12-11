@@ -3,8 +3,8 @@
   "version": "0.3.1",
   "description": "Verbatim transcript search for Claude Code, plus memory anchors and a no-context cold-read review of every memory write",
   "author": {
-    "name": "Aypex-agent"
+    "name": "sittingonagate"
   },
   "license": "MIT",
-  "repository": "https://github.com/Aypex-agent/claude-recall"
+  "repository": "https://github.com/sittingonagate/claude-recall"
 }
